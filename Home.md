@@ -1,4 +1,5 @@
 Welcome to the GraphGo wiki!
+
 [[https://github.com/nonkit/GraphGo/blob/master/images/GraphGo.png]]
 # GraphGo
 GraphGo is a Go game program written in C++. But not completed yet...
