@@ -4,4 +4,4 @@
 * Change Output. (version)
 * Push [Go].
 
-![How to Use CppDoc](./How to Use CppDoc_CppDoc.png)
+[[https://github.com/nonkit/GraphGo/blob/master/How%20to%20Use%20CppDoc_CppDoc.png]]
