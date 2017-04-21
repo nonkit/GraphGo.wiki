@@ -11,4 +11,13 @@ And also this project is from following two projects.
 * In JavaScript: [JavaScriptでどこでもプログラミング](http://www.nonkit.com/javascript/index.html) (2012-2014)
 * In Java: [作って遊ぼうJavaアプレット](http://www.nonkit.com/java.html) (2011-2012)
 
+# FOR USE
+N/A
+
+# FOR DEVELOPMENT
+* [Using Visual Studio Git with CodePlex](http://blogs.msdn.com/b/codeplex/archive/2013/01/30/using-visual-studio-git-with-codeplex.aspx)
+* [How to Use CppDoc](How-to-Use-CppDoc)
+
+# OTHER RESOURCES
+* [Markdown Basics](https://help.github.com/articles/markdown-basics/) (for README.md / GitHub Help)
 ***
